@@ -1,0 +1,22 @@
+body{
+    margin: 0px;
+}
+
+.dark{
+    background-color: black;
+    color: aliceblue;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.light{
+    background-color: whitesmoke;
+    color: black;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
